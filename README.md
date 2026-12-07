@@ -1,4 +1,4 @@
-# isbd_projects
+# Implementing Database Systems projects
 
 All projects will be done in RUST.
 
